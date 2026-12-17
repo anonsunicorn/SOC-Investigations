@@ -1,0 +1,8 @@
+type,observable,source,assessment,block_recommendation
+domain,notmesi[.]com,E01; E03; E07,Suspicious in context; not confirmed,Only context-specific
+url_pattern,hxxps://notmesi[.]com/[REDACTED],E01; E02,Personalized path omitted,Do not visit
+sms_sender_masked,(224) 864-XXXX,E01,Observed and masked; may be spoofed,Block original sender on affected device
+ipv4,172.67.167[.]32,E03; E05,Shared Cloudflare edge IP,Do not block globally
+ipv4,188.114.96[.]3,URLScan live information recording,Shared Cloudflare edge IP,Do not block globally
+nameserver,dimitris.ns.cloudflare[.]com,E07,Shared provider infrastructure,Do not block globally
+nameserver,serenity.ns.cloudflare[.]com,E07,Shared provider infrastructure,Do not block globally
